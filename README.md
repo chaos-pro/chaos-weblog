@@ -8,13 +8,13 @@
 
 ## 情绪管理
 
-- 2026-12-06 [人筹划太多，以致内心疲倦](docs/emotion/issue-007.md)
-- 2026-12-04 [千人何止千面](docs/emotion/issue-006.md)
-- 2026-11-18 [被PUA的人，你叫不醒](docs/emotion/issue-005.md)
-- 2026-11-15 [情绪的刀：两面都锋利](docs/emotion/issue-004.md)
-- 2026-11-07 [希望你也能轻松瘦下来](docs/emotion/issue-003.md)
-- 2026-10-25 [谁的旷野：不是烧心多年？](docs/emotion/issue-002.md)
-- 2026-10-18 [情绪围城，才是顶级的PUA](docs/emotion/issue-001.md)
+- 2026-12-06 [人筹划太多，以致内心疲倦](docs/heart/issue-007.md)
+- 2026-12-04 [千人何止千面](docs/heart/issue-006.md)
+- 2026-11-18 [被PUA的人，你叫不醒](docs/heart/issue-005.md)
+- 2026-11-15 [情绪的刀：两面都锋利](docs/heart/issue-004.md)
+- 2026-11-07 [希望你也能轻松瘦下来](docs/heart/issue-003.md)
+- 2026-10-25 [谁的旷野：不是烧心多年？](docs/heart/issue-002.md)
+- 2026-10-18 [情绪围城，才是顶级的PUA](docs/heart/issue-001.md)
 
 ## 人工智能
 
