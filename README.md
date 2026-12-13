@@ -8,6 +8,7 @@
 
 ## 情绪管理
 
+- 2026-12-11 [偶像高高在上，他没枕头的地方](docs/heart/issue-008.md)
 - 2026-12-06 [人筹划太多，以致内心疲倦](docs/heart/issue-007.md)
 - 2026-12-04 [千人何止千面](docs/heart/issue-006.md)
 - 2026-11-18 [被PUA的人，你叫不醒](docs/heart/issue-005.md)
