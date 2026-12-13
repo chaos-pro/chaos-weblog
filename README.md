@@ -6,7 +6,7 @@
 
 <img src="image/gzh.jpg" alt="三范式公众号" width="280" height="280" />
 
-## 情绪管理
+## 心路历程
 
 - 2026-12-11 [偶像高高在上，他没枕头的地方](docs/heart/issue-008.md)
 - 2026-12-06 [人筹划太多，以致内心疲倦](docs/heart/issue-007.md)
