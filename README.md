@@ -55,6 +55,7 @@
 
 ## 随笔记录
 
+- 2026-12-16 [2026：老我消失得像梦一样](docs/informal/issue-019.md)
 - 2026-11-27 [当项目只留下一个人](docs/informal/issue-018.md)
 - 2026-07-20 [互联网流量焦虑的生意](docs/informal/issue-017.md)
 - 2026-06-22 [没有项目经理的半年](docs/informal/issue-016.md)
